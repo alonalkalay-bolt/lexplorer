@@ -4,3 +4,4 @@ dist
 .turbo
 *.env.local
 .env
+.vercel

@@ -1,0 +1,18 @@
+{
+  "name": "lexplorer",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "parse": "node packages/parser/parse-all.mjs"
+  },
+  "devDependencies": {
+    "turbo": "^2.9.6",
+    "typescript": "^5.7.0"
+  }
+}

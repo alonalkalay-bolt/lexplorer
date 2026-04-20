@@ -1,0 +1,50 @@
+[
+  {
+    "id": "gdpr",
+    "shortName": "GDPR",
+    "fullName": "Regulation (EU) 2016/679 — General Data Protection Regulation",
+    "number": "(EU) 2016/679",
+    "type": "regulation",
+    "publicationDate": "2016-05-04",
+    "applicationDate": "2018-05-25",
+    "ojReference": "OJ L 119, 4.5.2016, p. 1",
+    "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679",
+    "totalArticles": 99,
+    "totalRecitals": 173,
+    "totalChapters": 11,
+    "color": "blue",
+    "icon": "🔒"
+  },
+  {
+    "id": "ai-act",
+    "shortName": "EU AI Act",
+    "fullName": "Regulation (EU) 2024/1689 — Artificial Intelligence Act",
+    "number": "(EU) 2024/1689",
+    "type": "regulation",
+    "publicationDate": "2024-07-12",
+    "applicationDate": "2026-08-02",
+    "ojReference": "OJ L 2024/1689, 12.7.2024",
+    "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202401689",
+    "totalArticles": 113,
+    "totalRecitals": 180,
+    "totalChapters": 13,
+    "color": "purple",
+    "icon": "🤖"
+  },
+  {
+    "id": "dora",
+    "shortName": "DORA",
+    "fullName": "Regulation (EU) 2022/2554 — Digital Operational Resilience Act",
+    "number": "(EU) 2022/2554",
+    "type": "regulation",
+    "publicationDate": "2022-12-27",
+    "applicationDate": "2025-01-17",
+    "ojReference": "OJ L 333, 27.12.2022, p. 1",
+    "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554",
+    "totalArticles": 64,
+    "totalRecitals": 106,
+    "totalChapters": 9,
+    "color": "green",
+    "icon": "🏦"
+  }
+]
